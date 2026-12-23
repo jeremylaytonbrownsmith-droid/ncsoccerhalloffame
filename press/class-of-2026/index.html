@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<!-- v1.0 - Press Release: Class of 2026 -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/gif" href="https://static.wixstatic.com/media/b61df5_2d78aa055ed941998b13bb85c7b266a7~mv2.gif">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Press Release: Class of 2026 | NC Soccer HOF</title>
+<meta name="description" content="FOR IMMEDIATE RELEASE — The North Carolina Soccer Hall of Fame announces its Class of 2026: Art Rex, Nelson Bobb, Art Patsch, Jose Cornejo, Jeffrey Thomas, and Mike Schaeffer.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0a1628;--deep:#0d1f3c;--gold:#c5a55a;--gold-l:#e0cc8a;--gold-d:#a68b3c;
+  --cream:#f6f1e7;--white:#fff;--g200:#e8e4db;--g400:#b0aa9e;--g600:#6b6860;--g800:#3a3832;
+}
+html,body{margin:0;padding:0;width:100%;overflow-x:hidden}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(--navy);-webkit-font-smoothing:antialiased}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes goldLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ===== HERO ===== */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--deep) 60%,#132f52 100%);padding:3.5rem 1rem 2.8rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 600px 300px at 50% 100%,rgba(197,165,90,.12),transparent 70%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(197,165,90,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(197,165,90,.04) 1px,transparent 1px);background-size:52px 52px}
+.hero-ring{position:absolute;border-radius:50%;pointer-events:none;border:1px solid rgba(197,165,90,.06);z-index:0}
+.hero-ring-1{width:600px;height:600px;top:-320px;right:-160px}
+.hero-ring-2{width:360px;height:360px;bottom:-200px;left:-90px;border-color:rgba(255,255,255,.03)}
+
+.crest-wrap{position:relative;z-index:1;animation:fadeUp .7s ease both}
+.crest-wrap img{width:110px;height:auto;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
+
+.eyebrow{font-family:'Oswald',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-top:1.3rem;position:relative;z-index:1;animation:fadeUp .7s ease .1s both}
+.hero h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(1.5rem,4.4vw,2.6rem);line-height:1.25;text-transform:uppercase;letter-spacing:.03em;color:var(--white);position:relative;z-index:1;margin-top:.7rem;animation:fadeUp .7s ease .18s both}
+.hero h1 span{color:var(--gold)}
+.hero-line{width:60px;height:2px;background:var(--gold);margin:1.4rem auto 0;animation:goldLine .8s ease .4s both;transform-origin:center;position:relative;z-index:1}
+.dateline{font-family:'Crimson Pro',serif;font-style:italic;font-weight:300;color:rgba(255,255,255,.55);margin-top:1rem;font-size:clamp(.85rem,2.5vw,.98rem);position:relative;z-index:1;animation:fadeUp .7s ease .25s both}
+
+/* ===== CONTAINER ===== */
+.container{max-width:760px;margin:0 auto;padding:3rem 1.5rem 3.5rem}
+
+.lede{font-size:1.1rem;line-height:1.85;color:var(--g800);margin-bottom:1.8rem}
+.lede strong{color:var(--navy)}
+
+.divider{display:flex;align-items:center;gap:14px;margin:2.6rem 0}
+.divider-line{flex:1;height:1px;background:var(--g200)}
+.divider-diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+
+.section-label{font-family:'Oswald',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.4rem;text-align:center}
+
+/* ===== INDUCTEE ENTRIES (card styling + scroll-reveal bio) ===== */
+.inductee-stack{position:relative}
+.inductee-entry{
+  position:relative;background:var(--white);border:1px solid var(--g200);
+  border-left:3px solid transparent;border-radius:12px;padding:1.7rem 1.9rem;
+  margin-bottom:1.4rem;box-shadow:0 3px 14px rgba(10,22,40,.06);
+  transition:border-color .3s ease,box-shadow .3s ease,transform .3s ease;
+}
+.inductee-entry:last-child{margin-bottom:0}
+.inductee-entry:hover{border-left-color:var(--gold);box-shadow:0 10px 26px rgba(10,22,40,.13);transform:translateY(-3px)}
+.inductee-name{display:inline-flex;align-items:baseline;gap:.5rem;font-family:'Oswald',sans-serif;font-size:1.2rem;font-weight:700;letter-spacing:.02em;color:var(--navy);text-decoration:none;margin-bottom:.6rem;transition:color .25s ease}
+.inductee-name:hover{color:var(--gold-d)}
+.inductee-name::after{content:'\2192';font-size:.85rem;color:var(--gold-d);opacity:.7;display:inline-block;transition:transform .25s ease,opacity .25s ease}
+.inductee-name:hover::after{transform:translateX(4px);opacity:1}
+.inductee-entry p{font-size:.98rem;line-height:1.8;color:var(--g600);opacity:0;transform:translateY(16px);transition:opacity .65s cubic-bezier(.22,.68,.28,1) .08s,transform .65s cubic-bezier(.22,.68,.28,1) .08s}
+.inductee-entry.in p{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){
+  .inductee-entry p{opacity:1;transform:none;transition:none}
+}
+
+/* ===== BANQUET CARD ===== */
+.banquet-card{background:linear-gradient(135deg,var(--navy),var(--deep));border-radius:14px;padding:2.2rem 2rem;margin:2.6rem 0;box-shadow:0 10px 30px rgba(10,22,40,.25);border-left:4px solid var(--gold);position:relative;overflow:hidden;text-align:center;transition:transform .3s ease,box-shadow .3s ease}
+.banquet-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(10,22,40,.38)}
+.banquet-card::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(197,165,90,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(197,165,90,.03) 1px,transparent 1px);background-size:30px 30px;pointer-events:none}
+.banquet-inner{position:relative;z-index:1}
+.banquet-label{font-family:'Oswald',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+.banquet-date{font-family:'Oswald',sans-serif;font-size:clamp(1.2rem,3.4vw,1.6rem);font-weight:700;color:var(--white);margin-bottom:.4rem}
+.banquet-venue{font-size:.95rem;color:rgba(255,255,255,.65);margin-bottom:1.5rem}
+.banquet-prices{display:flex;flex-wrap:wrap;justify-content:center;gap:1.8rem;margin-bottom:1.6rem}
+.banquet-price{text-align:center}
+.banquet-price-num{font-family:'Oswald',sans-serif;font-size:1.3rem;font-weight:700;color:var(--gold-l)}
+.banquet-price-label{font-size:.78rem;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.06em;margin-top:.15rem}
+.banquet-hotel{font-size:.85rem;color:rgba(255,255,255,.55);max-width:480px;margin:0 auto 1.6rem}
+
+.photo-cta{display:inline-block;padding:16px 48px;background:rgba(255,215,0,.9);color:var(--navy);font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:3px;text-transform:uppercase;text-decoration:none;border-radius:4px;transition:all .3s ease;box-shadow:0 4px 20px rgba(0,0,0,.2)}
+.photo-cta:hover{background:var(--gold);transform:translateY(-2px);box-shadow:0 6px 28px rgba(0,0,0,.3)}
+
+.about-card{background:var(--white);border:1px solid var(--g200);border-radius:10px;padding:1.8rem 2rem;margin-top:2.6rem;box-shadow:0 2px 10px rgba(10,22,40,.06);transition:transform .25s ease,box-shadow .25s ease}
+.about-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(10,22,40,.12)}
+.about-card h2{font-family:'Oswald',sans-serif;font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--navy);margin-bottom:.8rem}
+.about-card h2 span{color:var(--gold-d)}
+.about-card p{font-size:.93rem;line-height:1.8;color:var(--g600)}
+
+.media-contact{font-size:.9rem;line-height:1.8;color:var(--g600);text-align:center;margin-top:2.2rem}
+.media-contact strong{color:var(--navy);display:block;font-family:'Oswald',sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.4rem}
+
+.back-link{display:block;text-align:center;margin-top:2.8rem}
+.back-link a{color:var(--gold-d);font-family:'Oswald',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.back-link a:hover{text-decoration:underline}
+
+@media(min-width:769px){
+  .hero{padding:4.2rem 2rem 3.4rem}
+  .container{padding:3.6rem 2rem 4.2rem}
+}
+</style>
+</head>
+<body data-page="press">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-ring hero-ring-1"></div>
+  <div class="hero-ring hero-ring-2"></div>
+  <div class="crest-wrap">
+    <img src="https://static.wixstatic.com/media/b61df5_91e6ffbf67a14644b612d7ea3293baaa~mv2.png/v1/fill/w_226,h_223,al_c,q_85,enc_avif,quality_auto/b61df5_91e6ffbf67a14644b612d7ea3293baaa~mv2.png" alt="North Carolina Soccer Hall of Fame crest">
+  </div>
+  <div class="eyebrow">For Immediate Release</div>
+  <h1>Six Influential Figures Who Shaped <span>North Carolina Soccer</span> Earn Hall of Fame Honors</h1>
+  <div class="hero-line"></div>
+  <div class="dateline">GREENSBORO, N.C.</div>
+</div>
+
+<div class="container">
+
+  <p class="lede">
+    The <strong>North Carolina Soccer Hall of Fame</strong> has announced its Class of 2026, recognizing six individuals whose contributions have left a lasting mark on the sport throughout the state. This year's inductees are <strong>Art Rex, Nelson Bobb, Art Patsch, Jose Cornejo, Jeffrey Thomas,</strong> and <strong>Mike Schaeffer</strong>.
+  </p>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+    <div class="divider-diamond"></div>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="section-label">Class of 2026</div>
+
+  <div class="inductee-stack">
+  <div class="inductee-entry">
+    <a class="inductee-name" href="/inductees/art-rex/">Art Rex</a>
+    <p>Art Rex has spent more than five decades in soccer as a player, coach, educator, and administrator. At Appalachian State University, he became the program's winningest coach, posting 147 victories over a twenty-year tenure that included seventeen seasons as head coach. He also helped the Mountaineers capture eight Southern Conference championships and earned conference Coach of the Year honors three times. Rex's influence extended well beyond the college game. During seventeen years as NCYSA's Vice President of Player and Coaching Development, he oversaw Olympic Development, coaching education, and youth academy programs that reached thousands of players. He has also served as a longtime coach educator for U.S. Soccer.</p>
+  </div>
+
+  <div class="inductee-entry">
+    <a class="inductee-name" href="/inductees/nelson-bobb/">Nelson Bobb</a>
+    <p>Nelson Bobb helped establish Greensboro as a destination for collegiate and international soccer during his twenty-six years as Director of Athletics at UNC Greensboro. He guided the university's transition from NCAA Division III to Division I, a period that saw the men's soccer program win national championships and the introduction of women's soccer in 1988. Bobb was instrumental in developing UNCG Soccer Stadium, which hosted international teams, Olympic champions, and the 1997 and 1998 NCAA Division I Women's Soccer Championships. He also opened university facilities to youth soccer organizations, strengthening the sport's presence in the Greensboro community. His contributions have earned him induction into both the UNCG Athletics Hall of Fame and the National Association of Collegiate Directors of Athletics Hall of Fame.</p>
+  </div>
+
+  <div class="inductee-entry">
+    <a class="inductee-name" href="/inductees/art-patsch/">Art Patsch</a>
+    <p>Art Patsch first made his name on the soccer field in Greensboro, where he earned Parade All-American honors at Grimsley High School in 1981 after scoring 28 goals and recording 20 assists as a senior. He continued his success at Appalachian State University, starting all four years, earning three All-Southern Conference selections, and contributing to two conference championship teams. Patsch later coached with the Greensboro Kickers and at Page High School, sharing his experience with another generation of players. Following his ALS diagnosis in 2019, Patsch has demonstrated remarkable determination, becoming an advocate for ALS awareness and research through community fundraising, clinical trials, and public outreach. His accomplishments as a player, coach, and community advocate reflect a lasting commitment to the sport and the people it brings together.</p>
+  </div>
+
+  <div class="inductee-entry">
+    <a class="inductee-name" href="/inductees/jose-cornejo/">Jose Cornejo</a>
+    <p>Jose Cornejo has spent nearly forty years coaching, teaching, and creating opportunities for young soccer players. At St. David's School in Raleigh, his teams have won four NCISAA state championships, while his work in youth soccer has produced six NCYSA state titles. He received the United Soccer Coaches High School Coach of Significance Award in 2020. As Director of Coaching at FVAA, Cornejo helped grow the organization from three teams to twenty-two. In 2014, he co-founded Futbol4All, a nonprofit that provides free soccer opportunities to children in underserved communities. His work has also included international soccer exchanges and community service programs, reflecting his belief that the sport can develop young people both on and off the field.</p>
+  </div>
+
+  <div class="inductee-entry">
+    <a class="inductee-name" href="/inductees/jeffrey-thomas/">Jeffrey Thomas</a>
+    <p>Jeffrey Thomas has been a fixture in North Carolina youth soccer for more than four decades. He began as a team manager with Charlotte Park Sharon Soccer Club, helping guide teams to ten North Carolina State Cup championships. His involvement eventually grew into leadership positions at the state and regional levels. From 2009 through 2023, Thomas served as NCYSA's Vice President of Tournaments and Travel, overseeing State Cup competitions, team travel, and participation in regional and national championships. He also held leadership roles with the Region III Premier League and has long supported youth and high school soccer in the Charlotte area. In 2025, NCYSA recognized his service with the Tom and Linda Mosier Award. He remains involved with both NCYSA and the North Carolina Soccer Hall of Fame.</p>
+  </div>
+
+  <div class="inductee-entry">
+    <a class="inductee-name" href="/inductees/mike-schaeffer/">Mike Schaeffer</a>
+    <p>Mike Schaeffer built a distinguished career as a player, coach, and leader in collegiate soccer. After a successful playing career at Washington and Lee University and a championship with Press Box SC, he spent nearly three decades as head coach at UNC Pembroke. His teams earned him four Coach of the Year honors, and in 2004 he guided the Braves to the NCAA Division II Final Four. Schaeffer also served on NCAA committees and worked with players through soccer camps, extending his influence beyond the college sidelines. Throughout his career, he emphasized both player development and the character-building opportunities the game offers.</p>
+  </div>
+  </div>
+
+  <div class="banquet-card">
+    <div class="banquet-inner">
+      <div class="banquet-label">Induction Banquet</div>
+      <div class="banquet-date">February 27, 2027</div>
+      <div class="banquet-venue">Sheraton Greensboro, Greensboro, NC</div>
+      <div class="banquet-prices">
+        <div class="banquet-price">
+          <div class="banquet-price-num">$100</div>
+          <div class="banquet-price-label">Adult</div>
+        </div>
+        <div class="banquet-price">
+          <div class="banquet-price-num">$35</div>
+          <div class="banquet-price-label">Child Under 6</div>
+        </div>
+      </div>
+      <div class="banquet-hotel">Discounted room rate of $151/night plus tax. Reservations open December 13, 2026.</div>
+      <a href="/tickets/" class="photo-cta">Get Tickets</a>
+    </div>
+  </div>
+
+  <div class="about-card">
+    <h2>About the North Carolina <span>Soccer Hall of Fame</span></h2>
+    <p>The North Carolina Soccer Hall of Fame promotes and supports the game of soccer in the State of North Carolina, recognizing and honoring those persons who have made significant contributions to the game of soccer in the State of North Carolina.</p>
+  </div>
+
+  <div class="media-contact">
+    <strong>Media Contact</strong>
+    For media inquiries, interview requests, or additional information about the Class of 2026, please <a href="/contact/" style="color:var(--gold-d);font-weight:600;">contact the North Carolina Soccer Hall of Fame</a>.
+  </div>
+
+  <div class="back-link">
+    <a href="/">&larr; Back to Home</a>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  var entries = document.querySelectorAll('.inductee-entry');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    entries.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (list) {
+    list.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3, rootMargin: '0px 0px -10% 0px' });
+  entries.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script src="/js/site.js"></script>
+</body>
+</html>
