@@ -394,8 +394,25 @@ body[data-page="home"] .hero::after {
 }
 .photo-cta:hover {
   background: var(--gold);
-  transform: translateY(-2px);
+  transform: translateY(-2px) scale(1.015);
   box-shadow: 0 6px 28px rgba(0,0,0,0.3);
+}
+
+/* Row of two or more CTA buttons, kept the same size regardless of label length */
+.btn-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+.btn-row .photo-cta {
+  margin-top: 0 !important;
+  min-width: 230px;
+  text-align: center;
+}
+@media (max-width: 480px) {
+  .btn-row .photo-cta { min-width: 0; width: 100%; max-width: 320px; }
 }
 
 /* ----------------------------- Gallery strip ----------------------------- */
