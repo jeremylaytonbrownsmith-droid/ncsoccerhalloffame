@@ -398,21 +398,31 @@ body[data-page="home"] .hero::after {
   box-shadow: 0 6px 28px rgba(0,0,0,0.3);
 }
 
-/* Row of two or more CTA buttons, kept the same size regardless of label length */
+/* Row of two or more CTA buttons, forced to the same width AND height via grid
+   (min-width alone won't do it — a longer label just stretches past the floor) */
 .btn-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
   gap: 16px;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 24px;
+  max-width: 540px;
+  margin: 24px auto 0;
 }
 .btn-row .photo-cta {
   margin-top: 0 !important;
-  min-width: 230px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
+  white-space: normal;
+  line-height: 1.3;
+  padding-left: 18px;
+  padding-right: 18px;
 }
 @media (max-width: 480px) {
-  .btn-row .photo-cta { min-width: 0; width: 100%; max-width: 320px; }
+  .btn-row { grid-template-columns: 1fr; max-width: 320px; }
 }
 
 /* ----------------------------- Gallery strip ----------------------------- */
