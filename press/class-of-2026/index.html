@@ -50,16 +50,23 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
 
 .section-label{font-family:'Oswald',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.4rem;text-align:center}
 
-/* ===== INDUCTEE ENTRIES ===== */
-.inductee-entry{margin-bottom:1.9rem;padding-bottom:1.9rem;padding-left:1.1rem;margin-left:-1.1rem;border-bottom:1px solid var(--g200);border-left:3px solid transparent;transition:border-color .3s ease,background .3s ease}
-.inductee-entry:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
-.inductee-entry:hover{border-left-color:var(--gold);background:rgba(197,165,90,.05)}
+/* ===== INDUCTEE ENTRIES (card styling + scroll-reveal bio) ===== */
+.inductee-stack{position:relative}
+.inductee-entry{
+  position:relative;background:var(--white);border:1px solid var(--g200);
+  border-left:3px solid transparent;border-radius:12px;padding:1.7rem 1.9rem;
+  margin-bottom:1.4rem;box-shadow:0 3px 14px rgba(10,22,40,.06);
+  transition:border-color .3s ease,box-shadow .3s ease,transform .3s ease;
+}
+.inductee-entry:last-child{margin-bottom:0}
+.inductee-entry:hover{border-left-color:var(--gold);box-shadow:0 10px 26px rgba(10,22,40,.13);transform:translateY(-3px)}
 .inductee-name{display:inline-flex;align-items:baseline;gap:.5rem;font-family:'Oswald',sans-serif;font-size:1.2rem;font-weight:700;letter-spacing:.02em;color:var(--navy);text-decoration:none;margin-bottom:.6rem;transition:color .25s ease}
 .inductee-name:hover{color:var(--gold-d)}
 .inductee-name::after{content:'\2192';font-size:.85rem;color:var(--gold-d);opacity:.7;display:inline-block;transition:transform .25s ease,opacity .25s ease}
 .inductee-name:hover::after{transform:translateX(4px);opacity:1}
 .inductee-entry p{font-size:.98rem;line-height:1.8;color:var(--g600);opacity:0;transform:translateY(16px);transition:opacity .65s cubic-bezier(.22,.68,.28,1) .08s,transform .65s cubic-bezier(.22,.68,.28,1) .08s}
 .inductee-entry.in p{opacity:1;transform:none}
+
 @media (prefers-reduced-motion: reduce){
   .inductee-entry p{opacity:1;transform:none;transition:none}
 }
@@ -130,6 +137,7 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
 
   <div class="section-label">Class of 2026</div>
 
+  <div class="inductee-stack">
   <div class="inductee-entry">
     <a class="inductee-name" href="/inductees/art-rex/">Art Rex</a>
     <p>Art Rex has spent more than five decades in soccer as a player, coach, educator, and administrator. At Appalachian State University, he became the program's winningest coach, posting 147 victories over a twenty-year tenure that included seventeen seasons as head coach. He also helped the Mountaineers capture eight Southern Conference championships and earned conference Coach of the Year honors three times. Rex's influence extended well beyond the college game. During seventeen years as NCYSA's Vice President of Player and Coaching Development, he oversaw Olympic Development, coaching education, and youth academy programs that reached thousands of players. He has also served as a longtime coach educator for U.S. Soccer.</p>
@@ -158,6 +166,7 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
   <div class="inductee-entry">
     <a class="inductee-name" href="/inductees/mike-schaeffer/">Mike Schaeffer</a>
     <p>Mike Schaeffer built a distinguished career as a player, coach, and leader in collegiate soccer. After a successful playing career at Washington and Lee University and a championship with Press Box SC, he spent nearly three decades as head coach at UNC Pembroke. His teams earned him four Coach of the Year honors, and in 2004 he guided the Braves to the NCAA Division II Final Four. Schaeffer also served on NCAA committees and worked with players through soccer camps, extending his influence beyond the college sidelines. Throughout his career, he emphasized both player development and the character-building opportunities the game offers.</p>
+  </div>
   </div>
 
   <div class="banquet-card">
