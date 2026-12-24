@@ -422,7 +422,10 @@ body[data-page="home"] .hero::after {
   padding-right: 18px;
 }
 @media (max-width: 480px) {
+  /* Stacked into one column here, so grid's row-stretch no longer equalizes
+     height across the two buttons -- give them a shared floor instead. */
   .btn-row { grid-template-columns: 1fr; max-width: 320px; }
+  .btn-row .photo-cta { min-height: 64px; }
 }
 
 /* ----------------------------- Gallery strip ----------------------------- */
