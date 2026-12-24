@@ -64,9 +64,10 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
 
 .divider{display:flex;align-items:center;gap:14px;margin:2.6rem auto;width:100%;max-width:none}
 .divider-line{flex:1;height:1px;background:var(--g200)}
-.divider-diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+.divider-diamond{width:11px;height:11px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
 
-.section-label{font-family:'Oswald',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);margin-bottom:1.4rem;text-align:center}
+.section-label{font-family:'Oswald',sans-serif;font-size:clamp(1.6rem,3.2vw,2.1rem);font-weight:700;letter-spacing:.03em;text-transform:none;color:var(--navy);margin-bottom:1.8rem;text-align:center}
+.section-label span{color:var(--gold-d)}
 
 /* ===== INDUCTEE ENTRIES (card styling + scroll-reveal) ===== */
 .inductee-stack{position:relative}
@@ -156,7 +157,7 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
     <div class="divider-line"></div>
   </div>
 
-  <div class="section-label">Class of 2026</div>
+  <div class="section-label">Class of <span>2026</span></div>
 
   <div class="inductee-stack">
   <div class="inductee-entry">
