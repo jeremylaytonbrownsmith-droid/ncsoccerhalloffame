@@ -105,6 +105,11 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
 .inductee-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;transition:transform .5s}
 .inductee-card:hover .inductee-photo img{transform:scale(1.03)}
 .inductee-photo::after{content:'';position:absolute;inset:0;border:1px solid rgba(197,165,90,.15);border-radius:6px;pointer-events:none}
+/* No headshot on file yet -- show the crest as a deliberate placeholder instead of a
+   logo stretched/cropped like a photo */
+.inductee-photo.is-placeholder{background:linear-gradient(135deg,#f3eee1,#e6dec9)}
+.inductee-photo.is-placeholder img{object-fit:contain;padding:22px;box-sizing:border-box;transition:transform .4s}
+.inductee-card:hover .inductee-photo.is-placeholder img{transform:scale(1.06)}
 .inductee-info{flex:1;padding-top:.2rem;min-width:0}
 .inductee-info h2{font-family:'Oswald',sans-serif;font-size:1.2rem;font-weight:600;color:var(--navy);margin-bottom:.15rem;transition:color .2s}
 .inductee-card:hover .inductee-info h2{color:var(--gold-d)}
@@ -119,6 +124,8 @@ body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(-
 .bio-hero-inner{max-width:1100px;margin:0 auto;display:flex;gap:1.5rem;align-items:flex-end;padding-bottom:0;position:relative}
 .bio-hero-photo{width:220px;min-width:220px;border-radius:8px 8px 0 0;overflow:hidden;box-shadow:0 -4px 20px rgba(0,0,0,.3);position:relative;z-index:2;margin-bottom:-3rem}
 .bio-hero-photo img{width:100%;display:block}
+.bio-hero-photo.is-placeholder{background:linear-gradient(135deg,#f3eee1,#e6dec9)}
+.bio-hero-photo.is-placeholder img{padding:14% 10% 0;box-sizing:border-box}
 .bio-hero-text{padding-bottom:1.5rem;animation:fadeUp .5s ease both;min-width:0}
 .bio-hero-text .bio-class-tag{font-family:'Oswald',sans-serif;font-size:.7rem;font-weight:400;text-transform:uppercase;letter-spacing:.18em;color:var(--gold);margin-bottom:.3rem}
 .bio-hero-text h1{font-family:'Oswald',sans-serif;font-size:clamp(1.4rem,4vw,2.4rem);font-weight:700;color:var(--white);line-height:1.1;margin-bottom:.4rem}
@@ -459,6 +466,8 @@ All Inductees
 <script src="/js/inductees-data.js"></script>
 <script>
 const logoUrl = "https://static.wixstatic.com/media/b61df5_91e6ffbf67a14644b612d7ea3293baaa~mv2.png/v1/fill/w_226,h_223,al_c,q_85,enc_avif,quality_auto/b61df5_91e6ffbf67a14644b612d7ea3293baaa~mv2.png";
+const CREST_ID = 'b61df5_91e6ffbf67a14644b612d7ea3293baaa';
+function isPlaceholderPhoto(src) { return src.indexOf(CREST_ID) !== -1; }
 
 const byYear = {};
 inductees.forEach(i => { if (!byYear[i.year]) byYear[i.year] = []; byYear[i.year].push(i); });
@@ -527,7 +536,8 @@ byYear[yr].forEach((person, idx) => {
 const row = document.createElement('div');
 row.className = 'inductee-card';
 row.style.animationDelay = (idx * .08) + 's';
-row.innerHTML = '<div class="inductee-photo-wrap"><div class="inductee-photo"><img src="' + person.img + '" alt="' + person.name + '"></div></div><div class="inductee-info"><div class="inductee-year-tag">Class of ' + yr + '</div><h2>' + person.name + '</h2><p>' + person.desc + '</p><button class="read-more-btn">Read More →</button></div>';
+const photoClass = 'inductee-photo' + (isPlaceholderPhoto(person.img) ? ' is-placeholder' : '');
+row.innerHTML = '<div class="inductee-photo-wrap"><div class="' + photoClass + '"><img src="' + person.img + '" alt="' + person.name + '"></div></div><div class="inductee-info"><div class="inductee-year-tag">Class of ' + yr + '</div><h2>' + person.name + '</h2><p>' + person.desc + '</p><button class="read-more-btn">Read More →</button></div>';
 row.querySelector('.read-more-btn').addEventListener('click', (e) => { e.stopPropagation(); showBio(yr, idx); });
 container.appendChild(row);
 });
@@ -546,6 +556,7 @@ document.getElementById('bioName').textContent = person.name;
 document.getElementById('bioShort').textContent = person.desc;
 document.getElementById('bioImg').src = person.img;
 document.getElementById('bioImg').alt = person.name;
+document.querySelector('.bio-hero-photo').classList.toggle('is-placeholder', isPlaceholderPhoto(person.img));
 document.getElementById('backToClassLabel').textContent = 'Class of ' + yr;
 
 const bioText = document.getElementById('bioText');
